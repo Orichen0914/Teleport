@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/shaders">
+        <file alias="screen_map.vert">../src/shaders/screen_map.vert</file>
+        <file alias="screen_map.frag">../src/shaders/screen_map.frag</file>
+        <file alias="passthrough.vert">../src/shaders/passthrough.vert</file>
+        <file alias="passthrough.frag">../src/shaders/passthrough.frag</file>
+    </qresource>
+</RCC>
